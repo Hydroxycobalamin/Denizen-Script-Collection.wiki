@@ -1,4 +1,4 @@
-PreChunk is a script which pre-generates your square shaped maps.
+PreChunk is a script which pre-generates square shaped maps.
 
 The center of your map is the coordinate 0,0, so your map will be generated around that.
 
