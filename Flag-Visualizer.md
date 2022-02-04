@@ -9,7 +9,7 @@ To visualize location flags you have to gather data first. New gathered blocks w
 |Command|Description|
 |-------|-----------|
 |`/visualizeflag search my.cool.sub.flag.path location red_wool`|gathers data for all blocks flagged my.cool.sub.flag.path in a range of 50 blocks of the player location. Flagged blocks will be shown as `red_wool`|
-|`/visualizeflag search my.cool.sub.flag.path chunk red_wool`|gathers data for all blocks falgged my.cool.sub.flag.path in the chunk the player is currently in, flagged blocks will be shown as red_wool|
+|`/visualizeflag search my.cool.sub.flag.path chunk red_wool`|gathers data for all blocks flagged my.cool.sub.flag.path in the chunk the player is currently in, flagged blocks will be shown as red_wool|
 |`visualizeflag search my_flag`|gathers data for all blocks flagged my_flag in the chunk the player is currently in, flagged blocks will be shown as bedrock.|
 
 If you finished gathering use `/visualizeflag` or the same command you used to gather data to stop gathering.
