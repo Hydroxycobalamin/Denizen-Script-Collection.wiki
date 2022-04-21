@@ -14,4 +14,5 @@ For all commands the player needs the `lights.admin` permission.
 
 # Adding and removing lights!
 With the Light Tool you can add and remove lights. Simply rightclick a supported block to add or remove it. 
+
 The user must have the `lights.admin` permission to use the tool.
