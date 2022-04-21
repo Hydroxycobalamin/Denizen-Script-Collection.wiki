@@ -22,3 +22,5 @@ Size table:
 # Recommended way to pregenerate a map
 
 The recommended way to pregenerate a map is by setting up a local server and setting the `wait` time between chunkloads to 1t. After the map is pregenerated upload it to your productive server. This method is faster and won't affect your productive server while generating the map.
+
+If you need help setting up a local server click: https://guide.denizenscript.com/guides/first-steps/local-test-server.html
