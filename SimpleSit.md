@@ -7,4 +7,4 @@ It has two config options.
 |Option|Description|
 |-------|-----------|
 |`sit-on-corners`|If false, players wont be able to sit on corner stairs.|
-|`players-reach-any-block`|If false, players wont be able to sit on stairs, which they can not reach if the distance between them and the block|
+|`players-reach-any-block`|If false, players wont be able to sit on stairs, which they can not reach from their location.|
