@@ -1,5 +1,7 @@
 SimpleSit is a script which lets your players to sit on any stairs. 
 
+A player has to simply right click a stair with nothing in their hand.
+
 It has two config options.
 
 |Option|Description|
