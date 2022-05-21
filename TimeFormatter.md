@@ -8,8 +8,8 @@ It supports 12 hour and 24 hour time format. Optionally it displays the time per
 
 Examples:
 
-|Tag|Returns|Description
-|---|-------|
-|`<proc[format_time].context[<player.world>\|12\|true]>`|`02:10AM Night`|Returns the players worlds time in an 12 hour format with period.
-|`<proc[format_time].context[<player>\|12`|`02:10AM`|Returns the time of a player in 12 hour format without period.
-|`<proc[format_time].context[12123\|24\|true]>`|`18:07 Day`|Returns a specific time in a 24 hour format with period.
+|Tag|Returns|Description|
+|---|-------|-----------|
+|`<proc[format_time].context[<player.world>\|12\|true]>`|`02:10AM Night`|Returns the players worlds time in an 12 hour format with period.|
+|`<proc[format_time].context[<player>\|12`|`02:10AM`|Returns the time of a player in 12 hour format without period.|
+|`<proc[format_time].context[12123\|24\|true]>`|`18:07 Day`|Returns a specific time in a 24 hour format with period.|
