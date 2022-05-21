@@ -2,9 +2,11 @@ TimeFormatter is a scripter utility procedure which formats Minecraft Time in an
 
 It supports 12 hour and 24 hour time format. Optionally it displays the time period.
 
-1. The first argument must be a valid world, player or integer. 
+1. The first object must be a valid world, player or integer. 
 2. The second must be either 12 or 24 depending on what time format you want. 
 3. The last one is a boolean which is optional, if set to true the time period will be shown.
+
+Syntax for context `[PlayerTag/WorldTag/Element(Integer)]|[12/24]|(true/{false})`
 
 Examples:
 
