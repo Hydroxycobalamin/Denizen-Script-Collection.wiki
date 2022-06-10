@@ -1,5 +1,9 @@
 Hammer Time is a script which different types of hammers to the game which break a 3x3x1 area. 
 
+## Note
+
+If you going to use the resource pack, please provide credits in form of a link to the GitHub Repo.
+
 # Recipes
 
 Hammers can be crafted with the same materials as vanilla tools. So a netherite hammer can be crafted on a smithing table with a `Diamond Hammer` and a `Netherite Ingot`. For Wooden, Stone, Iron, Gold and Diamond Hammers the crafting recipe is as follows:
