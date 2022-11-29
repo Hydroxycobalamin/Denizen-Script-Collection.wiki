@@ -1,6 +1,6 @@
 Lore Formatter is a scripter utility, which formats your lore automatically.
 
-```dsc
+```DenizenScript 
 # Sample usage
 sample_item:
     type: item
