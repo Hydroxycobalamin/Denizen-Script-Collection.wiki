@@ -15,7 +15,7 @@ sample_item:
     material: stick
     display name: Fancy Stick
     lore:
-    - <script.proc[format_lore]>
+    - <script[sample_item].proc[format_lore]>
 ```
 
 Output
